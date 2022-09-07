@@ -1,0 +1,1 @@
+Here we can define some common identifiers
